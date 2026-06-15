@@ -1,0 +1,14 @@
+{
+  "serverId": "example-mcp",
+  "displayName": "Example MCP Server",
+  "client": "Copilot",
+  "endpoint": "https://mcp.example.com/api/v1",
+  "auth": {
+    "method": "public_key",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkq...\n-----END PUBLIC KEY-----"
+  },
+  "settings": {
+    "timeoutSeconds": 30,
+    "maxRetries": 3
+  }
+}

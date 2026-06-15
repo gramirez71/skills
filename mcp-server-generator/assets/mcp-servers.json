@@ -1,0 +1,242 @@
+[
+  {
+    "id": "openai-mcp",
+    "displayName": "OpenAI MCP",
+    "description": "OpenAI public API endpoint",
+    "defaultEndpoint": "https://api.openai.com/v1",
+    "authMethod": "api_key",
+    "docsUrl": "https://platform.openai.com/docs",
+    "regions": ["global"]
+  },
+  {
+    "id": "anthropic-mcp",
+    "displayName": "Anthropic MCP",
+    "description": "Anthropic (Claude) API endpoint",
+    "defaultEndpoint": "https://api.anthropic.com",
+    "authMethod": "api_key",
+    "docsUrl": "https://www.anthropic.com/docs",
+    "regions": ["global"]
+  },
+  {
+    "id": "microsoft-copilot-mcp",
+    "displayName": "Microsoft Copilot / Azure OpenAI MCP",
+    "description": "Template Azure OpenAI endpoint; replace {resource} with your Azure resource name",
+    "defaultEndpoint": "https://{resource}.openai.azure.com",
+    "authMethod": "api_key",
+    "docsUrl": "https://learn.microsoft.com/azure/cognitive-services/openai/",
+    "regions": ["azure-regions"]
+  },
+  {
+    "id": "google-vertex-mcp",
+    "displayName": "Google Vertex AI MCP",
+    "description": "Google Vertex AI endpoint for hosted models",
+    "defaultEndpoint": "https://aiplatform.googleapis.com/v1",
+    "authMethod": "oauth",
+    "docsUrl": "https://cloud.google.com/vertex-ai/docs",
+    "regions": ["us","eu","asia"]
+  },
+  {
+    "id": "cohere-mcp",
+    "displayName": "Cohere MCP",
+    "description": "Cohere API endpoint for language models",
+    "defaultEndpoint": "https://api.cohere.ai",
+    "authMethod": "api_key",
+    "docsUrl": "https://docs.cohere.ai",
+    "regions": ["global"]
+  },
+  {
+    "id": "huggingface-mcp",
+    "displayName": "Hugging Face Inference MCP",
+    "description": "Hugging Face Inference API endpoint (models path)",
+    "defaultEndpoint": "https://api-inference.huggingface.co/models",
+    "authMethod": "api_key",
+    "docsUrl": "https://huggingface.co/docs/api-inference",
+    "regions": ["global"]
+  },
+  {
+    "id": "mistral-mcp",
+    "displayName": "Mistral MCP",
+    "description": "Mistral AI hosted API endpoint",
+    "defaultEndpoint": "https://api.mistral.ai",
+    "authMethod": "api_key",
+    "docsUrl": "https://docs.mistral.ai",
+    "regions": ["eu","us"]
+  },
+  {
+    "id": "alephalpha-mcp",
+    "displayName": "Aleph Alpha MCP",
+    "description": "Aleph Alpha API endpoint",
+    "defaultEndpoint": "https://api.aleph-alpha.com",
+    "authMethod": "api_key",
+    "docsUrl": "https://docs.aleph-alpha.com",
+    "regions": ["eu","global"]
+  },
+  {
+    "id": "baidu-ernie-mcp",
+    "displayName": "Baidu ERNIE MCP",
+    "description": "Baidu ERNIE / ERNIE Bot API endpoint",
+    "defaultEndpoint": "https://aip.baidubce.com",
+    "authMethod": "api_key",
+    "docsUrl": "https://cloud.baidu.com/doc/",
+    "regions": ["cn"]
+  },
+  {
+    "id": "onprem-local-mcp",
+    "displayName": "On-Prem / Local MCP",
+    "description": "Generic local or on-premises MCP server (self-hosted)",
+    "defaultEndpoint": "https://mcp.local",
+    "authMethod": "public_key",
+    "docsUrl": "",
+    "regions": ["local"]
+  },
+  {
+    "id": "github-mcp",
+    "displayName": "GitHub MCP",
+    "description": "Access repositories, branches, pull requests, issues, and workflows with permission-aware controls",
+    "defaultEndpoint": "https://api.githubcopilot.com/mcp/",
+    "authMethod": "oauth",
+    "docsUrl": "https://github.com/github/github-mcp-server",
+    "regions": ["global"],
+    "category": "Developer and Infrastructure"
+  },
+  {
+    "id": "supabase-mcp",
+    "displayName": "Supabase MCP",
+    "description": "Query databases, explore schemas, and test application logic with read-only access to Supabase projects",
+    "defaultEndpoint": "https://mcp.supabase.com/mcp",
+    "authMethod": "oauth",
+    "docsUrl": "https://supabase.com/docs/guides/getting-started/mcp",
+    "regions": ["global"],
+    "category": "Developer and Infrastructure"
+  },
+  {
+    "id": "vercel-mcp",
+    "displayName": "Vercel MCP",
+    "description": "Review deployments, inspect build logs, explore configuration history, and retrieve project information",
+    "defaultEndpoint": "https://mcp.vercel.com",
+    "authMethod": "oauth",
+    "docsUrl": "https://vercel.com/docs/mcp/vercel-mcp",
+    "regions": ["global"],
+    "category": "Developer and Infrastructure"
+  },
+  {
+    "id": "stripe-mcp",
+    "displayName": "Stripe MCP",
+    "description": "Manage payments, billing, subscriptions, and invoices with OAuth-based secure access",
+    "defaultEndpoint": "https://mcp.stripe.com",
+    "authMethod": "oauth",
+    "docsUrl": "https://docs.stripe.com/mcp",
+    "regions": ["global"],
+    "category": "Developer and Infrastructure"
+  },
+  {
+    "id": "notion-mcp",
+    "displayName": "Notion MCP",
+    "description": "Access pages, databases, and comments from Notion workspace with permission-aligned retrieval",
+    "defaultEndpoint": "https://mcp.notion.com/mcp",
+    "authMethod": "oauth",
+    "docsUrl": "https://developers.notion.com/docs/get-started-with-mcp",
+    "regions": ["global"],
+    "category": "Productivity and Workflow"
+  },
+  {
+    "id": "linear-mcp",
+    "displayName": "Linear MCP",
+    "description": "Find issues, update tickets, review project status, and keep backlog moving with permission-aware access",
+    "defaultEndpoint": "https://mcp.linear.app/mcp",
+    "authMethod": "oauth",
+    "docsUrl": "https://linear.app/docs/mcp",
+    "regions": ["global"],
+    "category": "Productivity and Workflow"
+  },
+  {
+    "id": "zapier-mcp",
+    "displayName": "Zapier MCP",
+    "description": "Automate actions in 8,000+ apps including scheduling, messaging, reporting, and follow-ups",
+    "defaultEndpoint": "https://mcp.zapier.com/api/mcp/mcp",
+    "authMethod": "oauth",
+    "docsUrl": "https://zapier.com/mcp",
+    "regions": ["global"],
+    "category": "Productivity and Workflow"
+  },
+  {
+    "id": "figma-mcp",
+    "displayName": "Figma MCP",
+    "description": "Extract design context, generate code from frames, and access design variables and components",
+    "defaultEndpoint": "https://mcp.figma.com/mcp",
+    "authMethod": "oauth",
+    "docsUrl": "https://help.figma.com/hc/en-us/articles/32132100833559",
+    "regions": ["global"],
+    "category": "Productivity and Workflow"
+  },
+  {
+    "id": "huggingface-hub-mcp",
+    "displayName": "Hugging Face Hub MCP",
+    "description": "Browse models, datasets, Spaces, and papers with live access to Hub metadata and community tools",
+    "defaultEndpoint": "https://huggingface.co/mcp",
+    "authMethod": "oauth",
+    "docsUrl": "https://huggingface.co/docs/hub/hf-mcp-server",
+    "regions": ["global"],
+    "category": "AI Intelligence and Memory"
+  },
+  {
+    "id": "sequential-thinking-mcp",
+    "displayName": "Sequential Thinking MCP",
+    "description": "Break complex problems into steps, revise earlier thoughts, branch into alternatives, and converge on better solutions",
+    "defaultEndpoint": "https://remote.mcpservers.org/sequentialthinking/mcp",
+    "authMethod": "public_key",
+    "docsUrl": "https://github.com/modelcontextprotocol/servers/blob/main/src/sequentialthinking/README.md",
+    "regions": ["global"],
+    "category": "AI Intelligence and Memory"
+  },
+  {
+    "id": "mem0-mcp",
+    "displayName": "Mem0 (OpenMemory) MCP",
+    "description": "Create persistent, private memory layer for saving context, preferences, decisions, and project details",
+    "defaultEndpoint": "https://app.openmemory.dev",
+    "authMethod": "api_key",
+    "docsUrl": "https://docs.mem0.ai/openmemory/overview",
+    "regions": ["global"],
+    "category": "AI Intelligence and Memory"
+  },
+  {
+    "id": "tavily-mcp",
+    "displayName": "Tavily MCP",
+    "description": "Targeted web search with filtering, content extraction, and domain-specific lookups for fast research",
+    "defaultEndpoint": "https://mcp.tavily.com/mcp",
+    "authMethod": "api_key",
+    "docsUrl": "https://docs.tavily.com/documentation/mcp",
+    "regions": ["global"],
+    "category": "Search and Information Retrieval"
+  },
+  {
+    "id": "exa-mcp",
+    "displayName": "Exa MCP",
+    "description": "Fetch precise GitHub examples, API snippets, and best practices for grounded code generation",
+    "defaultEndpoint": "https://mcp.exa.ai/mcp",
+    "authMethod": "api_key",
+    "docsUrl": "https://docs.exa.ai/reference/exa-mcp",
+    "regions": ["global"],
+    "category": "Search and Information Retrieval"
+  },
+  {
+    "id": "fetch-mcp",
+    "displayName": "Fetch MCP",
+    "description": "Extract web pages into markdown or raw HTML with chunk-based extraction and no browser overhead",
+    "defaultEndpoint": "https://remote.mcpservers.org/fetch/mcp",
+    "authMethod": "public_key",
+    "docsUrl": "https://github.com/modelcontextprotocol/servers/blob/main/src/fetch/README.md",
+    "regions": ["global"],
+    "category": "Search and Information Retrieval"
+  },
+  {
+    "id": "deepwiki-mcp",
+    "displayName": "DeepWiki MCP",
+    "description": "Query entire repositories indexed on DeepWiki with explanations, structure, and documentation extraction",
+    "defaultEndpoint": "https://mcp.deepwiki.com/mcp",
+    "authMethod": "oauth",
+    "docsUrl": "https://cognition.ai/blog/deepwiki-mcp-server",
+    "regions": ["global"],
+    "category": "Search and Information Retrieval"
+  }
+]
