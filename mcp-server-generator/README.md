@@ -24,7 +24,7 @@ Security notes
 
 How to update the server list
 -----------------------------
-The skill includes 25 pre-configured MCP servers from the DataCamp article "Top 15 Remote MCP Servers Every AI Builder Should Know in 2026":
+The skill includes 25 pre-configured MCP servers from the DataCamp article "Top 15 Remote MCP Servers Every AI Builder Should Know in 2026" and the top 10 MCP Server according with gemini:
 
 **AI Model Providers (10):** OpenAI, Anthropic, Azure OpenAI, Google Vertex AI, Cohere, Hugging Face Inference, Mistral, Aleph Alpha, Baidu ERNIE, On-Prem/Local
 
